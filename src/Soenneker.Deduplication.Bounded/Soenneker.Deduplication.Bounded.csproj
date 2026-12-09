@@ -50,7 +50,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Hashing.XxHash" Version="11.0.151" />
+        <PackageReference Include="Soenneker.Hashing.XxHash" Version="11.0.152" />
         <PackageReference Include="Soenneker.Sets.Concurrent.Bounded" Version="11.0.78" />
     </ItemGroup>
 </Project>
